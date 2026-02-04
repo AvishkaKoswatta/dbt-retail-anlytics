@@ -1,0 +1,25 @@
+# Python virtual environment
+venv/
+.env
+
+# dbt compiled files
+target/
+dbt_packages/
+
+# Logs
+logs/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE/editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# compiled artifacts from dbt docs
+manifest.json
+run_results.json

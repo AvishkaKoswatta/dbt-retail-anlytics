@@ -1,0 +1,9 @@
+version: 2
+
+snapshots:
+  - name: customers_snapshot
+    description: "Snapshot of customers table"
+    target_schema: analytics
+    strategy: timestamp
+    unique_key: customer_id
+    updated_at: updated_at
